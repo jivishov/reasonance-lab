@@ -1,0 +1,53 @@
+/* HeadPain Studio film and project links */
+.hp-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+  padding-block: clamp(32px, 4vw, 58px);
+  border-top: 1px solid var(--line);
+}
+.hp-feature [hidden] { display: none; }
+.hp-copy h2 { font: 400 clamp(38px, 4.1vw, 56px)/1.1 var(--serif); letter-spacing: -.04em; margin: 14px 0 17px; }
+.hp-copy em { color: var(--accent); }
+.hp-intro { font: 20px/1.4 var(--serif); letter-spacing: -.02em; }
+.hp-text { margin-top: 11px; font-size: 14px; line-height: 1.75; color: var(--muted); }
+.hp-limit { margin-top: 14px; padding-left: 12px; border-left: 2px solid var(--accent); font-size: 12px; line-height: 1.6; }
+.hp-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin-top: 22px; }
+.hp-links .text-link { min-height: 42px; }
+.hp-film { position: relative; min-width: 0; }
+#hp-watch, #hp-video { display: block; position: relative; width: 100%; aspect-ratio: 16/9; background: #08161b; }
+#hp-video[hidden], #hp-watch[hidden] { display: none; }
+#hp-watch img { display: block; width: 100%; height: auto; }
+.hp-play {
+  position: absolute; right: 5%; bottom: 9%;
+  display: inline-flex; align-items: center; gap: 9px;
+  padding: 10px 15px; font-size: 13px; font-weight: 600;
+  color: var(--paper); background: #102027eb; border: 1px solid #b7e5dc9e; border-radius: 30px;
+  transition: background .2s, color .2s;
+}
+.hp-play svg { width: 16px; height: 16px; color: #92e4d3; }
+.hp-play span { font: 11px var(--mono); padding-left: 10px; border-left: 1px solid #93a4a8; }
+#hp-watch:is(:hover, :focus-visible) .hp-play { color: #07191a; background: #a0ebdb; }
+#hp-watch:is(:hover, :focus-visible) svg { color: inherit; }
+.hp-error { padding-top: 10px; font-size: 13px; }
+#headpain-project .method-link { display: inline-block; }
+@media(max-width: 900px) {
+  .hp-feature { grid-template-columns: 1fr; gap: 24px; }
+  .hp-copy { max-width: 640px; }
+  .hp-copy h2 { margin: 10px 0 13px; }
+  .hp-links { margin-top: 17px; }
+}
+@media(max-width: 480px) {
+  .hp-play { font-size: 12px; gap: 6px; padding: 7px 11px; right: 4%; bottom: 7%; }
+  .hp-play svg { width: 13px; height: 13px; }
+  .hp-links { gap: 6px 16px; }
+  .hp-links .button { gap: 9px; padding: 10px 13px; }
+}
+@media print { .hp-film { display: none; } .hp-feature { display: block; } }
+.hp-privacy { font-size: 12px; line-height: 1.55; margin-top: 14px; color: var(--muted); }
+.hp-prompt { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 12px; }
+.hp-prompt p { flex: 1 1 190px; }
+.hp-privacy button { background: transparent; min-height: 32px; padding: 3px 0; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.hp-edit { font-size: 11px; }
+@media print { .hp-privacy { display: none; } }

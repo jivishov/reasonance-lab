@@ -143,6 +143,23 @@ const PROJECTS = [
     featured: true,
   },
 
+  {
+    id: "headpain-studio",
+    name: "HeadPain Studio",
+    tagline: "Interactive 3D pain mapping and head and neck anatomy.",
+    description:
+      "Explore fictional pain patterns and separate reference studies. For education and research only. Not for diagnosis or medical advice.",
+    domain: "chem-sci",
+    status: "live",
+    links: {
+      live: "https://jivishov.github.io/headpain_studio/",
+      repo: "https://github.com/jivishov/headpain_studio",
+      docs: "https://reasonance.az/#headpain-studio",
+    },
+    tech: ["3D anatomy", "JavaScript", "Canvas"],
+    featured: true,
+  },
+
   /* ---------- 03 · Robotics & Hardware ---------- */
   {
     id: "robostudio",
