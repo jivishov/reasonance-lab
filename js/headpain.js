@@ -109,7 +109,10 @@
     error.hidden = false;
   });
 
+  // The media element retains played ranges across replays. Count each
+  // playback milestone once per page so replaying can't inflate completion.
   let started = false;
+  let completed = false;
   let milestone = 25;
   video.addEventListener('playing', () => {
     if (started) return;
@@ -126,8 +129,8 @@
     }
   });
   video.addEventListener('ended', () => {
+    if (completed || !started) return;
+    completed = true;
     track('headpain_video_complete');
-    started = false;
-    milestone = 25;
   });
 })();

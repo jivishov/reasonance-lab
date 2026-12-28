@@ -16,6 +16,8 @@ The Science listing and player are in `index.html`. The player uses the 40-secon
 
 The optional GA4 integration reads `data-ga4-id` on `#headpain-studio`. Only a public web stream measurement ID belongs there. Leaving it empty disables the tag. The project asks visitors before loading Analytics and respects Global Privacy Control and Do Not Track. No tracking code is added to the standalone studio.
 
+For project-only reports, use a dedicated web stream with enhanced measurement turned off. The custom video events count each milestone once per page load, including when someone replays the tour.
+
 | Portfolio event | When it fires |
 | --- | --- |
 | `headpain_view` | At least 30% of the feature enters view, once per page load |

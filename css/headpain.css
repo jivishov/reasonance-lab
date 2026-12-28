@@ -20,7 +20,7 @@
 #hp-video[hidden], #hp-watch[hidden] { display: none; }
 #hp-watch img { display: block; width: 100%; height: auto; }
 .hp-play {
-  position: absolute; right: 5%; bottom: 9%;
+  position: absolute; right: 5%; bottom: 16%;
   display: inline-flex; align-items: center; gap: 9px;
   padding: 10px 15px; font-size: 13px; font-weight: 600;
   color: var(--paper); background: #102027eb; border: 1px solid #b7e5dc9e; border-radius: 30px;
@@ -39,7 +39,7 @@
   .hp-links { margin-top: 17px; }
 }
 @media(max-width: 480px) {
-  .hp-play { font-size: 12px; gap: 6px; padding: 7px 11px; right: 4%; bottom: 7%; }
+  .hp-play { font-size: 12px; gap: 6px; padding: 7px 11px; right: 4%; }
   .hp-play svg { width: 13px; height: 13px; }
   .hp-links { gap: 6px 16px; }
   .hp-links .button { gap: 9px; padding: 10px 13px; }
