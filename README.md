@@ -14,9 +14,9 @@ A portfolio of projects by Dr. Emil Jivishov, exploring AI and learning, chemist
 
 The Science listing and player are in `index.html`. The player uses the 40-second web edition and poster in `assets/headpain-studio/`. The MP4 keeps its original credits and educational warning. Replace the MP4 and poster together when the studio tour changes.
 
-The optional GA4 integration reads `data-ga4-id` on `#headpain-studio`. Only a public web stream measurement ID belongs there. Leaving it empty disables the tag. The project asks visitors before loading Analytics and respects Global Privacy Control and Do Not Track. No tracking code is added to the standalone studio.
+The HeadPain Studio feature shares VirtualLab’s GA4 web stream. The integration reads `data-ga4-id` on `#headpain-studio`. Only a public web stream measurement ID belongs there. Leaving it empty disables the tag. The project asks visitors before loading Analytics and respects Global Privacy Control and Do Not Track. No tracking code is added to the standalone studio.
 
-For project-only reports, use a dedicated web stream with enhanced measurement turned off. The custom video events count each milestone once per page load, including when someone replays the tour.
+For HeadPain Studio reports, filter event names by the `headpain_` prefix. Each custom event includes `project=headpain_studio`. The shared stream can also include standard events from Google Analytics. The custom video events count each milestone once per page load, including when someone replays the tour.
 
 | Portfolio event | When it fires |
 | --- | --- |
